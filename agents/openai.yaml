@@ -1,0 +1,13 @@
+interface:
+  display_name: 活人感写作
+  short_description: 和你共创观点，再分章节写出有判断、有证据的 AI 产品专业文章
+  default_prompt: 使用 $human-writing，先和我反复讨论并打磨一个 AI 产品观点，观点确认后再给大纲，大纲确认后按章节写。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
